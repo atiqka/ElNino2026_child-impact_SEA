@@ -89,7 +89,7 @@ Unpopulated or zero-population internal cells are preserved as "NA" and shaded n
 
 Copyright (c) 2026 Atiq Kainan Ahmed.
 
-Codes and files in this repository are licensed under the MIT License.  
+Code and files in this repository are licensed under the MIT License.  
 
 **Note: Underlying datasets (Copernicus ERA5-Land, WorldPop, UNICEF CCRR, and Natural Earth) are subject to their respective original data licenses and terms of use.**
 
